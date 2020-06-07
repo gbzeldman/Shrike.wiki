@@ -1,0 +1,1 @@
+Project Shrike is a open source single sign on. 
